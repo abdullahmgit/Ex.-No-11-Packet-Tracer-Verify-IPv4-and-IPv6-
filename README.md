@@ -1,5 +1,5 @@
 # Ex. No: 11 – Packet Tracer: Verify IPv4 and IPv6 Addressing
-# Date: ___________
+# Date: 9.12.26
 ________________________________________<br>
 # Objective
 To configure, verify, and test dual-stack (IPv4 and IPv6) addressing on a Cisco Packet Tracer network topology.<br>
@@ -15,7 +15,9 @@ ________________________________________<br>
 • Copper straight-through and Serial DCE/DTE cables<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1–R2–R3 in series and PCs connected to edge routers.)<br>
+
+<img width="777" height="505" alt="Screenshot 2026-12-09 200055" src="https://github.com/user-attachments/assets/0d1b4948-f278-46ac-94ed-07a02b7cccb1" />
+<br>
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IPv4 Address / Subnet Mask	IPv6 Address / Prefix	Default Gateway<br>
@@ -64,11 +66,42 @@ ________________________________________<br>
 # Verification & Testing
 • Successful ping replies indicate proper dual-stack connectivity.<br>
 • Trace route confirms correct path through routers R1–R2–R3.<br>
-________________________________________
+
 # Output (Attach Screenshots)
 • ipconfig /all and ipv6config /all output for both PCs.<br>
+
+#PC1
+
+<img width="870" height="915" alt="Screenshot 2026-12-09 222703" src="https://github.com/user-attachments/assets/e68d070b-4657-4848-94cc-1a9e2f0046de" />
+
+#PC0
+
+<img width="692" height="887" alt="Screenshot 2026-12-09 195957" src="https://github.com/user-attachments/assets/8b0ca342-786f-4030-a187-7f79b3abb0ce" />
+
+
 • Ping results for IPv4 and IPv6.<br>
+
+#PC0 -> PC1
+
+<img width="537" height="237" alt="Screenshot 2026-12-09 194746" src="https://github.com/user-attachments/assets/51481816-31fa-43c1-acf3-55344a79be77" />
+<img width="507" height="235" alt="Screenshot 2026-12-09 194919 - Copy" src="https://github.com/user-attachments/assets/d0bda837-5237-478e-a612-8db457b25040" />
+
+#PC1 -> PC0
+
+<img width="516" height="235" alt="Screenshot 2026-12-09 195521" src="https://github.com/user-attachments/assets/456f1da4-8223-4e18-9ccf-43e48db3a660" />
+<img width="560" height="242" alt="Screenshot 2026-12-09 195629" src="https://github.com/user-attachments/assets/1793554c-e673-4193-a734-81b48a95dfb8" />
+
+
 • Traceroute results showing intermediate hops.<br>
+
+#PC0 -> PC1
+
+<img width="560" height="360" alt="Screenshot 2026-12-09 195050" src="https://github.com/user-attachments/assets/8b63ec4d-6f8a-4ab9-992a-6930b1a7f5eb" />
+
+#PC1 -> PC0
+
+<img width="516" height="235" alt="Screenshot 2026-12-09 195521" src="https://github.com/user-attachments/assets/cac45750-5707-4a01-8692-84744618d475" />
+
 ________________________________________
 # Result
 The dual-stack IPv4 and IPv6 addressing scheme was successfully verified. Both addressing types achieved full connectivity between PC1 and PC2 through multiple routers, confirming correct configuration and routing.
